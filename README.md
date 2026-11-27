@@ -1,0 +1,4 @@
+# Small password checker
+## I caved i'm learning c++
+
+Hello to my dedicated 1 follower! In my last project, I mentioned that java was too high level and innefficient for a long term language for me and I wanted to learn c++. Well, I'm learning c++. This is a small program that asks for a password and checks for it. I'm trying to wrap my head around references and pointers and threads and a bunch of other complicated things, but so far, my java knowledge has carried over nicely. Once I figure all the complicated stuff out I'll try my usual rite of passage for a language (a permanent storage password checker) but this time, I'll encrypt the password and have it not just run in tui but in a window.
